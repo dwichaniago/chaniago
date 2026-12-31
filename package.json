@@ -1,0 +1,6 @@
+{
+  "name": "dashboard-complaint",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" }
+}
